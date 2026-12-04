@@ -1,0 +1,6 @@
+:HL["/job-agent-ai/_next/static/chunks/426z1u75_5661.css","style"]
+:HL["/job-agent-ai/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/job-agent-ai/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"discover","h":96,"c":"$Q2"}]]
+0:{"b":"byHsbS95ZsUklUbz3mDRM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

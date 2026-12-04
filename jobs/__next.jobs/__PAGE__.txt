@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/job-agent-ai/_next/static/chunks/12zzghlqdi8c5.js"
+3:"/job-agent-ai/_next/static/chunks/24htnrx5fvkyi.js"
+4:"/job-agent-ai/_next/static/chunks/22mllozei2u_x.js"
+5:"/job-agent-ai/_next/static/chunks/1xry8ccuexbqn.js"
+6:"/job-agent-ai/_next/static/chunks/3wy9jm2oocu1f.js"
+7:I[83536,["$2","$3","$4","$5","$6"],"default"]
+8:I[32215,["$2","$3","$4","$5","$6"],"DashboardLayout"]
+9:I[39756,["$2","$3","$4","$5","$6"],"default"]
+a:I[37457,["$2","$3","$4","$5","$6"],"default"]
+11:I[5014,["$2","$3","$4","$5","$6"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3","$4","$5","$6"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3","$4","$5","$6"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/job-agent-ai/_next/static/chunks/426z1u75_5661.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"children":[["$","div",null,{"className":"mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between","children":[["$","div",null,{"children":[["$","h1",null,{"className":"text-2xl font-bold tracking-tight sm:text-3xl","children":"All Jobs"}],["$","p",null,{"className":"mt-1 text-sm text-muted-foreground","children":"Browse and manage discovered job opportunities."}]]}],["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":["$","span",null,{"className":"inline-flex items-center rounded-full px-2.5 py-1 text-xs font-medium bg-warning-soft text-warning-text","children":["Coming in ","Phase 6"]}]}]]}],["$","div",null,{"className":"rounded-xl border border-border bg-card text-card-foreground shadow-sm p-6 sm:p-10","children":["$","div",null,{"className":"mx-auto max-w-xl text-center","children":[["$","div",null,{"className":"mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10","children":["$","$L11",null,{"icon":{"name":"briefcase-business","size":24,"node":[["path",{"d":"M12 12h.01","key":"1mp3jc"}],["path",{"d":"M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2","key":"1ksdt3"}],["path",{"d":"M22 13a18.15 18.15 0 0 1-20 0","key":"12hx5q"}],["rect",{"width":"20","height":"14","x":"2","y":"6","rx":"2","key":"i6l2r4"}]]},"className":"h-8 w-8 text-primary"}]}],["$","h2",null,{"className":"text-xl font-semibold","children":["All Jobs"," module"]}],["$","p",null,{"className":"mt-2 text-sm text-muted-foreground","children":["The page layout is ready. Backend integration will be implemented in ","Phase 6","."]}],["$","div",null,{"className":"my-6 rounded-xl border border-border bg-muted/40 p-5 text-left","children":[["$","h3",null,{"className":"mb-3 font-semibold","children":"Planned features"}],["$","ul",null,{"className":"space-y-3","children":[["$","li","PrimeReact job data table",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"PrimeReact job data table"]}],["$","li","Search and filtering",{"className":"flex items-start gap-3 text-sm","children":["$L12","Search and filtering"]}],"$L13","$L14","$L15","$L16"]}]]}],"$L17"]}]}]]}],null,"$L18"]}],"p":"$@19","v":null,"s":"$c"}}]]
+d:[["children",{"s":"jobs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/job-agent-ai/_next/static/chunks/426z1u75_5661.css","precedence":"next"}],["$","script","script-0",{"src":"/job-agent-ai/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/job-agent-ai/_next/static/chunks/24htnrx5fvkyi.js","async":true}],["$","script","script-2",{"src":"/job-agent-ai/_next/static/chunks/22mllozei2u_x.js","async":true}],["$","script","script-3",{"src":"/job-agent-ai/_next/static/chunks/1xry8ccuexbqn.js","async":true}],["$","script","script-4",{"src":"/job-agent-ai/_next/static/chunks/3wy9jm2oocu1f.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"JobAgent AI"}],["$","meta","1",{"name":"description","content":"AI-powered job discovery, resume matching, application management and interview tracking."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1f","v":null,"s":"$c"}},"u":"$@20","b":"byHsbS95ZsUklUbz3mDRM"}
+21:I[22016,["$2","$3","$4","$5","$6"],""]
+22:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+12:["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}]
+13:["$","li","Pagination and sorting",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Pagination and sorting"]}]
+14:["$","li","Company and location filters",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Company and location filters"]}]
+15:["$","li","Job description preview",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Job description preview"]}]
+16:["$","li","Application links",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Application links"]}]
+17:["$","$L21",null,{"href":"/","className":"inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-border px-4 text-sm font-medium hover:bg-muted","children":[["$","$L11",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-4 w-4"}],"Back to Dashboard"]}]
+18:["$","$L22",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+c:300
+23:null
+20:true
+c:C
+e:"$undefined"
+b:"$undefined"
+1f:"$undefined"
+19:"$undefined"
