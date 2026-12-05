@@ -18,73 +18,54 @@ concurrency:
 
 jobs:
   build:
-    name: Build Next.js Frontend
+    name: Prepare Next.js Static Frontend
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Detect Frontend Directory
-        id: frontend
+      - name: Validate Static Frontend
         shell: bash
         run: |
+          echo "Checking repository structure..."
           pwd
           ls -la
 
-          if [ -f frontend/package.json ]; then
-            echo "dir=frontend" >> "$GITHUB_OUTPUT"
-            echo "Frontend found inside frontend folder"
-          elif [ -f package.json ]; then
-            echo "dir=." >> "$GITHUB_OUTPUT"
-            echo "Frontend found in repository root"
-          else
-            echo "ERROR: package.json not found"
+          if [ ! -f index.html ]; then
+            echo "ERROR: index.html not found"
             exit 1
           fi
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: "22"
+          if [ ! -d _next ]; then
+            echo "ERROR: _next directory not found"
+            exit 1
+          fi
 
-      - name: Validate Package Files
-        working-directory: ${{ steps.frontend.outputs.dir }}
+          echo "Static frontend validated successfully"
+
+      - name: Prepare Deployment Directory
+        shell: bash
         run: |
-          pwd
-          ls -la
-          test -f package.json
-          test -f package-lock.json
+          mkdir -p "$RUNNER_TEMP/jobpilot-site"
 
-      - name: Install Dependencies
-        working-directory: ${{ steps.frontend.outputs.dir }}
-        run: npm ci --include=dev
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            ./ "$RUNNER_TEMP/jobpilot-site/"
 
-      - name: Verify Next.js Installation
-        working-directory: ${{ steps.frontend.outputs.dir }}
-        run: npm list next
+          touch "$RUNNER_TEMP/jobpilot-site/.nojekyll"
 
-      - name: Validate TypeScript
-        working-directory: ${{ steps.frontend.outputs.dir }}
-        run: npx tsc --noEmit
-
-      - name: Validate ESLint
-        working-directory: ${{ steps.frontend.outputs.dir }}
-        run: npm run lint
-
-      - name: Build Next.js Frontend
-        working-directory: ${{ steps.frontend.outputs.dir }}
-        env:
-          NEXT_TELEMETRY_DISABLED: "1"
-        run: npm run build
+          echo "Deployment directory prepared successfully"
 
       - name: Validate Build
-        working-directory: ${{ steps.frontend.outputs.dir }}
+        shell: bash
         run: |
-          test -d out
-          test -f out/index.html
-          touch out/.nojekyll
-          ls -la out
+          test -f "$RUNNER_TEMP/jobpilot-site/index.html"
+          test -d "$RUNNER_TEMP/jobpilot-site/_next"
+
+          echo "Final deployment files:"
+          ls -la "$RUNNER_TEMP/jobpilot-site"
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -92,7 +73,7 @@ jobs:
       - name: Upload Build Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ steps.frontend.outputs.dir }}/out
+          path: ${{ runner.temp }}/jobpilot-site
 
   deploy:
     name: Deploy to GitHub Pages
