@@ -1,4 +1,3 @@
-
 name: Deploy JobAgent AI Frontend
 
 on:
@@ -13,70 +12,46 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: github-pages
   cancel-in-progress: true
 
 jobs:
   build:
-    name: Prepare Next.js Static Frontend
+    name: Prepare Static Website
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Validate Static Frontend
-        shell: bash
+      - name: Validate Static Website
         run: |
-          echo "Checking repository structure..."
-          pwd
-          ls -la
+          echo "Validating static website..."
+          test -f index.html
+          test -d _next
+          echo "Validation successful"
 
-          if [ ! -f index.html ]; then
-            echo "ERROR: index.html not found"
-            exit 1
-          fi
-
-          if [ ! -d _next ]; then
-            echo "ERROR: _next directory not found"
-            exit 1
-          fi
-
-          echo "Static frontend validated successfully"
-
-      - name: Prepare Deployment Directory
-        shell: bash
+      - name: Prepare Website
         run: |
-          mkdir -p "$RUNNER_TEMP/jobpilot-site"
+          mkdir -p "$RUNNER_TEMP/site"
 
           rsync -a \
             --exclude='.git' \
             --exclude='.github' \
-            ./ "$RUNNER_TEMP/jobpilot-site/"
+            ./ "$RUNNER_TEMP/site/"
 
-          touch "$RUNNER_TEMP/jobpilot-site/.nojekyll"
-
-          echo "Deployment directory prepared successfully"
-
-      - name: Validate Build
-        shell: bash
-        run: |
-          test -f "$RUNNER_TEMP/jobpilot-site/index.html"
-          test -d "$RUNNER_TEMP/jobpilot-site/_next"
-
-          echo "Final deployment files:"
-          ls -la "$RUNNER_TEMP/jobpilot-site"
+          touch "$RUNNER_TEMP/site/.nojekyll"
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Build Artifact
+      - name: Upload Website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ runner.temp }}/jobpilot-site
+          path: ${{ runner.temp }}/site
 
   deploy:
-    name: Deploy to GitHub Pages
+    name: Deploy Static Website
     needs: build
     runs-on: ubuntu-latest
 
