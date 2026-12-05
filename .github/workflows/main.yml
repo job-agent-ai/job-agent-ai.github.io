@@ -21,68 +21,68 @@ jobs:
     name: Build Next.js Frontend
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: frontend
-
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Validate Package Files
+      - name: Detect Frontend Directory
+        id: frontend
+        shell: bash
         run: |
           pwd
           ls -la
 
-          test -f package.json || {
+          if [ -f frontend/package.json ]; then
+            echo "dir=frontend" >> "$GITHUB_OUTPUT"
+            echo "Frontend found inside frontend folder"
+          elif [ -f package.json ]; then
+            echo "dir=." >> "$GITHUB_OUTPUT"
+            echo "Frontend found in repository root"
+          else
             echo "ERROR: package.json not found"
             exit 1
-          }
-
-          test -f package-lock.json || {
-            echo "ERROR: package-lock.json not found"
-            exit 1
-          }
+          fi
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
-      - name: Verify Node and NPM
+      - name: Validate Package Files
+        working-directory: ${{ steps.frontend.outputs.dir }}
         run: |
-          node --version
-          npm --version
+          pwd
+          ls -la
+          test -f package.json
+          test -f package-lock.json
 
       - name: Install Dependencies
+        working-directory: ${{ steps.frontend.outputs.dir }}
         run: npm ci --include=dev
 
       - name: Verify Next.js Installation
+        working-directory: ${{ steps.frontend.outputs.dir }}
         run: npm list next
 
       - name: Validate TypeScript
+        working-directory: ${{ steps.frontend.outputs.dir }}
         run: npx tsc --noEmit
 
       - name: Validate ESLint
+        working-directory: ${{ steps.frontend.outputs.dir }}
         run: npm run lint
 
       - name: Build Next.js Frontend
+        working-directory: ${{ steps.frontend.outputs.dir }}
         env:
           NEXT_TELEMETRY_DISABLED: "1"
         run: npm run build
 
       - name: Validate Build
+        working-directory: ${{ steps.frontend.outputs.dir }}
         run: |
-          test -d out || {
-            echo "ERROR: Build output directory not found"
-            exit 1
-          }
-
-          test -f out/index.html || {
-            echo "ERROR: index.html not found"
-            exit 1
-          }
-
+          test -d out
+          test -f out/index.html
           touch out/.nojekyll
           ls -la out
 
@@ -92,7 +92,7 @@ jobs:
       - name: Upload Build Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: frontend/out
+          path: ${{ steps.frontend.outputs.dir }}/out
 
   deploy:
     name: Deploy to GitHub Pages
