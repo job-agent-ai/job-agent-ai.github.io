@@ -1,4 +1,4 @@
-:HL["/jobpilot.github.io/_next/static/chunks/19ne8a1ck4zdi.css","style"]
+:HL["/_next/static/chunks/19ne8a1ck4zdi.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"eeKblslfnrbVaPmLrw2Kr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"XRfypvvo9n0FaG1AvIxvc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
