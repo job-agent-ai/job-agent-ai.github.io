@@ -39,14 +39,14 @@ jobs:
           done
           rm -rf "$RUNNER_TEMP/site-artifact"
           mkdir -p "$RUNNER_TEMP/site-artifact"
-          rsync -a --exclude='.git' --exclude='.github' ./ "$RUNNER_TEMP/site-artifact/"
-      - name: Upload github-pages artifact
-        uses: actions/upload-artifact@v4
+          # Copy by value and dereference links so the Pages artifact contains
+          # only regular files. The Pages action rejects symlinks/hard links.
+          cp -RL . "$RUNNER_TEMP/site-artifact/"
+          rm -rf "$RUNNER_TEMP/site-artifact/.git" "$RUNNER_TEMP/site-artifact/.github"
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: github-pages
           path: ${{ runner.temp }}/site-artifact
-          include-hidden-files: true
-          retention-days: 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -2,8 +2,6 @@
 .nojekyll
 __next.__PAGE__.txt
 __next._tree.txt
-_next/static/50ha_V8vdwLf12rzYCZlG/_buildManifest.js
-_next/static/50ha_V8vdwLf12rzYCZlG/_ssgManifest.js
 _next/static/chunks/109-4e56b4efae4aa8da.js
 _next/static/chunks/148-0368f08b1ceb252b.js
 _next/static/chunks/339-4c80604a7af16827.js
@@ -45,6 +43,8 @@ _next/static/chunks/next/dist/client/components/builtin/unauthorized-f005ec62af4
 _next/static/chunks/polyfills-42372ed130431b0a.js
 _next/static/chunks/webpack-293acc5650968e4d.js
 _next/static/css/23dc463b87e617a3.css
+_next/static/z-RmOM5UmfGglYNzQNfLN/_buildManifest.js
+_next/static/z-RmOM5UmfGglYNzQNfLN/_ssgManifest.js
 _not-found/__next._not-found/__PAGE__.txt
 _not-found/__next._tree.txt
 _not-found/index.html
