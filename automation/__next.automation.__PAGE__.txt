@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"static/chunks/422-5e06573876741438.js"
+3:"static/chunks/617-2394e96cbd8df4d3.js"
+4:"static/chunks/148-0368f08b1ceb252b.js"
+5:"static/chunks/764-92b07e56e797d42a.js"
+6:"static/chunks/339-4c80604a7af16827.js"
+7:"static/chunks/app/layout-8ea990b1c39dd053.js"
+8:I[6795,["422","$2","617","$3","148","$4","764","$5","339","$6","177","$7"],"default"]
+9:I[72864,["422","$2","617","$3","148","$4","764","$5","339","$6","177","$7"],"DashboardLayout"]
+a:I[57121,[],""]
+b:I[74581,[],""]
+12:"static/chunks/app/automation/page-5867b031aa762dad.js"
+13:I[90209,["422","$2","360","$12"],"default"]
+1a:"ViewportBoundary"
+1b:I[90484,[],"$1a"]
+1c:"MetadataBoundary"
+1d:I[90484,[],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[86869,[],"IconMark"]
+:HL["/_next/static/css/23dc463b87e617a3.css","style"]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"children":[["$","div",null,{"className":"mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between","children":[["$","div",null,{"children":[["$","h1",null,{"className":"text-2xl font-bold tracking-tight sm:text-3xl","children":"Browser Agent"}],["$","p",null,{"className":"mt-1 text-sm text-muted-foreground","children":"Manage assisted browser application workflows."}]]}],["$","div",null,{"className":"flex flex-wrap items-center gap-2","children":["$","span",null,{"className":"inline-flex items-center rounded-full px-2.5 py-1 text-xs font-medium bg-warning-soft text-warning-text","children":["Coming in ","Phase 8"]}]}]]}],["$","div",null,{"className":"rounded-xl border border-border bg-card text-card-foreground shadow-sm p-6 sm:p-10","children":["$","div",null,{"className":"mx-auto max-w-xl text-center","children":[["$","div",null,{"className":"mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10","children":["$","$L13",null,{"icon":{"name":"globe","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20","key":"13o1zl"}],["path",{"d":"M2 12h20","key":"9i4pu4"}]]},"className":"h-8 w-8 text-primary"}]}],["$","h2",null,{"className":"text-xl font-semibold","children":["Browser Agent"," module"]}],["$","p",null,{"className":"mt-2 text-sm text-muted-foreground","children":["The page layout is ready. Backend integration will be implemented in ","Phase 8","."]}],["$","div",null,{"className":"my-6 rounded-xl border border-border bg-muted/40 p-5 text-left","children":[["$","h3",null,{"className":"mb-3 font-semibold","children":"Planned features"}],["$","ul",null,{"className":"space-y-3","children":[["$","li","Job platform detection",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Job platform detection"]}],["$","li","Approved application preparation",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Approved application preparation"]}],["$","li","Supported form filling",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Supported form filling"]}],["$","li","Resume upload on permitted websites",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Resume upload on permitted websites"]}],"$L14","$L15","$L16"]}]]}],"$L17"]}]}]]}],null,"$L18"]}],"p":"$@19","v":null,"s":"$d"}}]]
+e:[["children",{"s":"automation","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/23dc463b87e617a3.css","precedence":"next"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"antialiased","children":["$","$L8",null,{"children":["$","$L9",null,{"children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"JobAgent AI"}],["$","meta","1",{"name":"description","content":"AI-powered job discovery, resume matching, application management and interview tracking."}],["$","link","2",{"rel":"icon","href":"/icon.svg?1bec7ea5b0d84c9c","type":"image/svg+xml","sizes":"any"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$d"}},"u":"$@21","b":"mfjpS2Nj9Z_sSZ7P70_PJ"}
+22:I[98500,["422","$2","360","$12"],""]
+23:I[90484,[],"OutletBoundary"]
+14:["$","li","Manual application review",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Manual application review"]}]
+15:["$","li","Browser activity logs",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Browser activity logs"]}]
+16:["$","li","Manual submission confirmation",{"className":"flex items-start gap-3 text-sm","children":[["$","span",null,{"aria-hidden":"true","className":"mt-1.5 h-2 w-2 shrink-0 rounded-full bg-primary"}],"Manual submission confirmation"]}]
+17:["$","$L22",null,{"href":"/","className":"inline-flex h-10 items-center justify-center gap-2 rounded-lg border border-border px-4 text-sm font-medium hover:bg-muted","children":[["$","$L13",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"h-4 w-4"}],"Back to Dashboard"]}]
+18:["$","$L23",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+d:300
+24:null
+21:true
+d:C
+f:"$undefined"
+c:"$undefined"
+20:"$undefined"
+19:"$undefined"
