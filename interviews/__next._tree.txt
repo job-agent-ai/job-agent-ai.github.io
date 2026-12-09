@@ -1,4 +1,4 @@
-:HL["/_next/static/css/75906b4e4f0fdb1c.css","style"]
+:HL["/_next/static/css/7b47b222853b2d51.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"interviews","h":96,"c":"$Q2"}]]
-0:{"b":"2tSsz-Ghl1CtXB9t7l5HE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"eVYRbNZTBlBPm1uceFH_N","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
