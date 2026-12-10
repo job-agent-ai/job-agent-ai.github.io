@@ -6,7 +6,7 @@
 6:"static/chunks/6609-d828c87ffe266439.js"
 7:"static/chunks/7238-e19ec609db67bbf1.js"
 8:"static/chunks/7959-c828743383d0dd04.js"
-9:"static/chunks/app/layout-9f3d48fce9f28f87.js"
+9:"static/chunks/app/layout-df0632df591a4328.js"
 a:I[6795,["5446","$2","8409","$3","8500","$4","9148","$5","6609","$6","7238","$7","7959","$8","7177","$9"],"default"]
 b:I[72864,["5446","$2","8409","$3","8500","$4","9148","$5","6609","$6","7238","$7","7959","$8","7177","$9"],"DashboardLayout"]
 c:I[57121,[],""]
@@ -15,24 +15,25 @@ d:I[74581,[],""]
 12:"static/chunks/4109-44cb05730db55508.js"
 13:"static/chunks/8934-119cc75818e48c0c.js"
 14:"static/chunks/2275-8c82fad08d4c7e1f.js"
-15:"static/chunks/app/automation/page-9961a5783c7ce069.js"
-16:I[51508,["5446","$2","8409","$3","8500","$4","9148","$5","4109","$12","8934","$13","2275","$14","9360","$15"],"default"]
-19:I[90484,[],"OutletBoundary"]
-1a:"$Sreact.suspense"
-1c:"ViewportBoundary"
-1d:I[90484,[],"$1c"]
-1f:"MetadataBoundary"
-20:I[90484,[],"$1f"]
-22:I[27123,[],"default",1]
+15:"static/chunks/1204-b946b9f4d312dd53.js"
+16:"static/chunks/app/automation/page-dc72ab7b4cd4ab59.js"
+17:I[51508,["5446","$2","8409","$3","8500","$4","9148","$5","4109","$12","8934","$13","2275","$14","1204","$15","9360","$16"],"default"]
+1a:I[90484,[],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[90484,[],"$1d"]
+20:"MetadataBoundary"
+21:I[90484,[],"$20"]
+23:I[27123,[],"default",1]
 :HL["/_next/static/css/f59e7c20e5a61c34.css","style"]
 f:X
-10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"Component":"$16","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@17","$@18"]}}],null,["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}],"p":false,"v":null}}]]
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],null,["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":false,"v":null}}]]
 e:[["children",{"s":"automation","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","automation",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f59e7c20e5a61c34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"antialiased","children":["$","$La",null,{"children":["$","$Lb",null,{"children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L21"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$22",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"i-1k9S1JwNZJ3F3Lu-lK5"}
+0:{"P":null,"c":["","automation",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f59e7c20e5a61c34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"className":"antialiased","children":["$","$La",null,{"children":["$","$Lb",null,{"children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$23",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"28LP99LzVBtqynxmI30q0"}
 f:C
-17:{}
-18:"$10:0:1:d:r:props:children:0:props:serverProvidedParams:params"
-1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-23:I[86869,[],"IconMark"]
-1b:null
-21:[["$","title","0",{"children":"JobAgent AI"}],["$","meta","1",{"name":"description","content":"AI-powered job discovery, resume matching, application management and interview tracking."}],["$","link","2",{"rel":"icon","href":"/icon.svg?1bec7ea5b0d84c9c","type":"image/svg+xml","sizes":"any"}],["$","$L23","3",{}]]
+18:{}
+19:"$10:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+24:I[86869,[],"IconMark"]
+1c:null
+22:[["$","title","0",{"children":"JobAgent AI"}],["$","meta","1",{"name":"description","content":"AI-powered job discovery, resume matching, application management and interview tracking."}],["$","link","2",{"rel":"icon","href":"/icon.svg?1bec7ea5b0d84c9c","type":"image/svg+xml","sizes":"any"}],["$","$L24","3",{}]]
