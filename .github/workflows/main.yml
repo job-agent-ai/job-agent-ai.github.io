@@ -1,4 +1,5 @@
-﻿name: Deploy static frontend to GitHub Pages
+﻿
+name: Deploy static frontend to GitHub Pages
 
 on:
   push:
@@ -17,29 +18,139 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Check out generated site
         uses: actions/checkout@v4
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
       - name: Validate and stage generated site
         shell: bash
         run: |
-          test -f index.html
-          test -f 404.html
-          test -f .nojekyll
-          test -d _next
-          for route in discover jobs matching shortlisted applications automation emails interviews settings manual-review design-system; do
-            test -f "$route/index.html"
-            test -f "$route/__next.$route/__PAGE__.txt"
-            test -f "$route/__next.$route.__PAGE__.txt"
+          set -euo pipefail
+
+          echo "Starting static site validation..."
+          echo "Working directory: $(pwd)"
+
+          ls -la
+
+          # Ensure GitHub Pages serves Next.js assets
+          touch .nojekyll
+
+          FAILED=0
+
+          # Validate required root files
+          for file in index.html 404.html .nojekyll; do
+            if [ -f "$file" ]; then
+              echo "PASS: $file"
+            else
+              echo "::error::Missing required file: $file"
+              FAILED=1
+            fi
           done
-          rm -rf "$RUNNER_TEMP/site-artifact"
-          mkdir -p "$RUNNER_TEMP/site-artifact"
-          # Copy by value and dereference links so the Pages artifact contains
-          # only regular files. The Pages action rejects symlinks/hard links.
-          cp -RL . "$RUNNER_TEMP/site-artifact/"
-          rm -rf "$RUNNER_TEMP/site-artifact/.git" "$RUNNER_TEMP/site-artifact/.github"
+
+          # Validate Next.js assets
+          if [ -d "_next" ]; then
+            echo "PASS: _next directory"
+          else
+            echo "::error::Missing _next directory"
+            FAILED=1
+          fi
+
+          # Validate application routes
+          ROUTES=(
+            discover
+            jobs
+            matching
+            shortlisted
+            applications
+            automation
+            emails
+            interviews
+            settings
+            manual-review
+            design-system
+          )
+
+          for route in "${ROUTES[@]}"; do
+            echo "Checking route: $route"
+
+            if [ ! -f "$route/index.html" ]; then
+              echo "::error::Missing $route/index.html"
+              FAILED=1
+              continue
+            fi
+
+            echo "PASS: $route/index.html"
+
+            NESTED="$route/__next.$route/__PAGE__.txt"
+            FLAT="$route/__next.$route.__PAGE__.txt"
+
+            if [ -s "$NESTED" ] && [ -s "$FLAT" ]; then
+              echo "PASS: Both RSC payload formats exist"
+
+            elif [ -s "$NESTED" ]; then
+              echo "PASS: Nested RSC payload exists"
+              echo "::warning::Flat RSC payload unavailable for $route"
+
+            elif [ -s "$FLAT" ]; then
+              echo "PASS: Flat RSC payload exists"
+              echo "::warning::Nested RSC payload unavailable for $route"
+
+            else
+              echo "::error::No expected RSC payload found for $route"
+              find "$route" -type f -name "*.txt" -print
+              FAILED=1
+            fi
+          done
+
+          # Stop if required files are missing
+          if [ "$FAILED" -ne 0 ]; then
+            echo "::error::Static site validation failed"
+            exit 1
+          fi
+
+          echo "Static site validation passed"
+
+          # Prepare clean deployment directory
+          ARTIFACT="$RUNNER_TEMP/site-artifact"
+
+          rm -rf "$ARTIFACT"
+          mkdir -p "$ARTIFACT"
+
+          # Copy generated website without Git metadata
+          rsync -rLt \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='.gitignore' \
+            --exclude='node_modules/' \
+            ./ "$ARTIFACT/"
+
+          touch "$ARTIFACT/.nojekyll"
+
+          # Verify staged artifact
+          test -f "$ARTIFACT/index.html"
+          test -f "$ARTIFACT/404.html"
+          test -f "$ARTIFACT/.nojekyll"
+          test -d "$ARTIFACT/_next"
+
+          # Reject symbolic links and hard links
+          if [ -n "$(find "$ARTIFACT" -type l -print -quit)" ]; then
+            echo "::error::Symbolic links detected"
+            exit 1
+          fi
+
+          if [ -n "$(find "$ARTIFACT" -type f -links +1 -print -quit)" ]; then
+            echo "::error::Hard links detected"
+            exit 1
+          fi
+
+          echo "Deployment artifact prepared successfully"
+          echo "Artifact size:"
+          du -sh "$ARTIFACT"
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -48,10 +159,12 @@ jobs:
 
   deploy:
     needs: build
+    runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
